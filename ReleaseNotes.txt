@@ -1,4 +1,8 @@
 
+
+===>>> 2026/December/01
+  - Update GraalVM and Java libraries
+
 ==>>> 2026/November/05
   - New aworkingjss directory
   - Updated pom.xml package versions
