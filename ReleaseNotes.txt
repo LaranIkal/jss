@@ -1,7 +1,7 @@
 
 
 ===>>> 2026/December/01
-  - Update GraalVM and Java libraries
+  - Update GraalVM to last JDK 25, and Java libraries
 
 ==>>> 2026/November/05
   - New aworkingjss directory

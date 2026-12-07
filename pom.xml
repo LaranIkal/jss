@@ -48,7 +48,7 @@
             <type>pom</type>
         </dependency>
 
-        <!-- Explicit GraalVM dependencies -->
+        <!-- Explicit GraalVM dependencies 
         <dependency>
             <groupId>org.graalvm.regex</groupId>
             <artifactId>regex</artifactId>
@@ -60,7 +60,7 @@
             <artifactId>truffle-api</artifactId>
             <version>${graalvm.version}</version>
         </dependency>
-
+        -->
         <!-- Jakarta Mail API (spec 2.1) -->
         <dependency>
             <groupId>jakarta.mail</groupId>
@@ -155,6 +155,9 @@
                                         <exclude>META-INF/*.SF</exclude>
                                         <exclude>META-INF/*.DSA</exclude>
                                         <exclude>META-INF/*.RSA</exclude>
+                                        <exclude>META-INF/MANIFEST.MF</exclude>
+                                        <exclude>META-INF/LICENSE.md</exclude>
+                                        <exclude>META-INF/NOTICE.md</exclude>
                                     </excludes>
                                 </filter>
                             </filters>

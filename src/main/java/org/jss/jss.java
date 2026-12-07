@@ -36,7 +36,8 @@ public class jss {
 
     String source = Files.readString( jsFile, StandardCharsets.UTF_8 );
 
-    try( Context context = Context.newBuilder("js", "regex")
+    // engine.WarnInterpreterOnly=false suppresses the "interpreter only" warning on a non-GraalVM JDK
+    try( Context context = Context.newBuilder("js")
         .allowAllAccess(true) // Allow using Java classes directly
         .option("engine.WarnInterpreterOnly", "false") // Disables compiler fallback logs
         .option("engine.WarnMethodScoping", "false") // Disables host access warning for GraalVM 25+
